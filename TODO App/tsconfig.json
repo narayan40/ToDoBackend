@@ -1,0 +1,15 @@
+{
+  
+  "compilerOptions": {
+   
+    "rootDir": "./",
+    "outDir": "./dist",
+
+    
+   
+    "module": "nodenext",
+    "target": "es2024",
+    "incremental": true,
+    "noEmitOnError": true
+  }
+}
